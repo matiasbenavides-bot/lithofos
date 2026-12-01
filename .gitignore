@@ -1,0 +1,11 @@
+# Artefactos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Capturas de verificación
+_cap-*.png
+captura*.png
+
+# Backups de scripts
+*.bak

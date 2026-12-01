@@ -1,0 +1,69 @@
+/* ═══════════════════════════════════════════════════
+   LITHOFOS — tokens.css
+   Escala neutra pura. El dorado NO es token de marca:
+   vive sólo en --oro-* y se usa exclusivamente dentro
+   del mineral (SVG pieza + sección de brillo).
+   ═══════════════════════════════════════════════════ */
+
+:root {
+  /* ── neutros (sin tinte, componentes iguales) ── */
+  --n-000: #000000;
+  --n-050: #060606;
+  --n-100: #0b0b0b;
+  --n-150: #121212;
+  --n-200: #1a1a1a;
+  --n-300: #262626;
+
+  --blanco:   #ffffff;
+  --gris-100: #e8e8e8;
+  --gris-200: #a8a8a8;
+  --gris-300: #767676;
+  --gris-400: #4a4a4a;
+
+  --ink:       var(--blanco);
+  --ink-soft:  var(--gris-100);
+  --ink-muted: var(--gris-200);
+  /* --ink-faint se usa en texto de 11–13 px: NO puede ser --gris-300 (#767676,
+     4.62:1, sólo válido para texto grande). Medido: #959595 = 7.01:1 sobre negro. */
+  --ink-faint: #959595;
+
+  --linea:        rgba(255, 255, 255, 0.10);
+  --linea-media:  rgba(255, 255, 255, 0.18);
+  --linea-fuerte: rgba(255, 255, 255, 0.34);
+
+  /* ── mineral (uso restringido: SÓLO pirita) ── */
+  --oro-1: #fff6d0;
+  --oro-2: #ffe9a3;
+  --oro-3: #e3b341;
+  --oro-4: #b58a24;
+  --oro-5: #6b4d12;
+
+  /* ── tipografía ── */
+  --serif: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --sans:  -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono:  ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ── espacio (escala 4) ── */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 2.5rem;
+  --s-8: 3.5rem;
+  --s-9: 5rem;
+  --s-10: 8rem;
+
+  /* ── layout ── */
+  --ancho: 1180px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --radio: 2px;
+
+  /* ── movimiento ── */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-suave: cubic-bezier(0.4, 0, 0.2, 1);
+  --t-rapido: 0.24s;
+  --t-medio: 0.55s;
+  --t-lento: 0.9s;
+}
